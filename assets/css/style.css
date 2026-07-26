@@ -260,6 +260,13 @@ p:last-child { margin-bottom: 0; }
 }
 .nav a:hover { color: var(--red); }
 .nav a.active { color: var(--red); }
+/* Buttons inside the nav (e.g. CTA) keep their own white text */
+.nav a.btn,
+.nav a.btn:hover,
+.nav a.btn-primary,
+.nav a.btn-primary:hover {
+  color: var(--white);
+}
 .nav a.active::after {
   content: "";
   position: absolute;
