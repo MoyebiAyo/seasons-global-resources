@@ -1,0 +1,53 @@
+====================================================================
+  SEASONS GLOBAL RESOURCES LIMITED — LOGOS TO ADD
+  Partners whose logos could not be auto-downloaded (sites block
+  automated requests). Please download manually and save the files
+  into:  assets/img/partners/
+  Naming must match exactly. Once added, the monogram fallback
+  will be replaced automatically.
+====================================================================
+
+1. TAISHAN BOAO
+   Save as: taishanboao.png  (or .gif/.jpg then update partners.json)
+   Source:   https://www.taishanboao.com
+   Logo is in the site header. Right-click the header logo image
+   on the homepage and "Save image as...". Current monogram: TS
+
+2. DAMPER TECHNOLOGY (DTL)
+   Save as: dampertechnology.png
+   Source:   https://www.dampertechnology.com
+   Logo URL: https://www.dampertechnology.com/wp-content/uploads/2023/03/DTL-Logo-1-e1680292527752.png
+   (Try opening this URL directly in a browser; the site may block
+   non-browser requests.) Current monogram: DT
+
+3. RADIODETECTION
+   Save as: radiodetection.png
+   Source:   https://www.radiodetection.com
+   Logo URL: https://www.radiodetection.com/sites/default/files/logos/RadioDetection_Logo_NEW.png
+   Current monogram: RD
+
+4. KINCIN
+   Save as: kincin.png
+   Source:   https://www.kincin.cn
+   Logo URL: https://www.kincin.cn/upload/202303/1679550080.png
+   (Chinese site — may require VPN or browser access.) Monogram: KI
+
+5. KINTEP
+   Save as: kintep.png
+   Source:   https://www.kintep.com
+   Logo URL: http://img.kintep.com/upload/202409/1726819963.png
+   (Chinese site — may require VPN or browser access.) Monogram: KT
+
+6. WISCO
+   Save as: wisco.png
+   Source:   https://www.wisco.in
+   NOTE: The wisco.in website is currently offline ("under
+   maintenance"). Logo unavailable until the site returns.
+   Contact: info@wisco.in   Monogram: WI
+
+====================================================================
+  AFTER DOWNLOADING:
+  If you save a logo with a different extension than shown above,
+  update the "logo" field in  assets/data/partners.json  to match
+  (e.g. "taishanboao.gif").
+====================================================================

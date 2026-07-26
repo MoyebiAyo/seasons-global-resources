@@ -1,0 +1,332 @@
+[
+  {
+    "id": "belgo-bearings",
+    "name": "Belgo Bearings",
+    "country": "Belgium",
+    "flag": "🇧🇪",
+    "category": "Industrial / Bearings",
+    "categoryKey": "industrial",
+    "logo": "belgo-bearings.png",
+    "website": "https://www.belgo-bearings.com",
+    "summary": "A specialist European manufacturer of industrial bearings produced to ISO and DIN quality standards across multiple production facilities. From its Brussels headquarters, Belgo provides expert engineering advice to help clients select bearings precisely matched to their operating demands.",
+    "products": [
+      "Industrial ball and roller bearings",
+      "Bearing selection and consulting",
+      "Sales, distribution and after-sales support",
+      "Manufacturing to ISO/DIN standards"
+    ],
+    "industry": "Industrial Components / Bearings Manufacturing"
+  },
+  {
+    "id": "belgo-industry",
+    "name": "Belgo Group",
+    "country": "Belgium",
+    "flag": "🇧🇪",
+    "category": "Industrial Manufacturing",
+    "categoryKey": "industrial",
+    "logo": "belgo-industry.png",
+    "website": "https://www.belgo-industry.com",
+    "summary": "BELGO Group is a manufacturer and supplier of high-quality industrial products, producing its own Belgo Bearings, Belgo Grease and the patented Belgo Easy Can Coating System, while exclusively supplying strategic-partner brands. Products are engineered in South Korea, Czech Republic and Switzerland under ISO/DIN quality standards.",
+    "products": [
+      "Belgo Bearings and Belgo Grease",
+      "Belgo Easy Can Coating System",
+      "Euro Belts and Das Swiss Chains",
+      "FlowGO Valves and BruxSteel wear parts",
+      "NanoTechSleeves"
+    ],
+    "industry": "Industrial Manufacturing — Power Transmission & Wear Parts"
+  },
+  {
+    "id": "taishanboao",
+    "name": "Taishan Boao International Trade",
+    "country": "China",
+    "flag": "🇨🇳",
+    "category": "Boilers & Pressure Vessels",
+    "categoryKey": "power",
+    "logo": null,
+    "monogram": "TS",
+    "website": "https://www.taishanboao.com",
+    "summary": "A subsidiary of Taishan Group managing international trade, technical cooperation and overseas investments for the parent company. It serves clients in over 20 countries and holds A-level boiler manufacturing qualifications along with ISO9001 and ASME certifications.",
+    "products": [
+      "Industrial steam boilers (DZL series)",
+      "Biomass and solid-fuel boilers",
+      "Pressure vessels and gas storage tanks",
+      "Transformers and power equipment"
+    ],
+    "industry": "Energy & Industrial Equipment — Boiler Manufacturing"
+  },
+  {
+    "id": "dampertechnology",
+    "name": "Damper Technology (DTL)",
+    "country": "United Kingdom",
+    "flag": "🇬🇧",
+    "category": "Dampers & Valves",
+    "categoryKey": "industrial",
+    "logo": null,
+    "monogram": "DT",
+    "website": "https://www.dampertechnology.com",
+    "summary": "Damper Technology Ltd designs, manufactures and services industrial dampers and actuated control systems, holding over 30 years of technical archives for several legacy brands. A subsidiary of the ORBINOX Group, DTL supplies customised damper solutions for the most demanding applications worldwide.",
+    "products": [
+      "Butterfly, multilouvre and diverter dampers",
+      "Stack and WHRU dampers",
+      "Guillotine isolation valves",
+      "Actuated control systems and spares"
+    ],
+    "industry": "Industrial Manufacturing — Dampers, Valves & Control Systems"
+  },
+  {
+    "id": "radiodetection",
+    "name": "Radiodetection",
+    "country": "United Kingdom",
+    "flag": "🇬🇧",
+    "category": "Detection Equipment",
+    "categoryKey": "industrial",
+    "logo": null,
+    "monogram": "RD",
+    "website": "https://www.radiodetection.com",
+    "summary": "Radiodetection develops specialised technology to find and map buried utilities, aiming to reduce cable strikes and promote safer excavation. Part of SPX, the organisation serves a global market with precision locating and pipeline integrity instruments.",
+    "products": [
+      "Cable Avoidance Tools (C.A.T)",
+      "Precision locators (RD8200, RD7200)",
+      "Ground Penetrating Radar (LMX200)",
+      "Pipe and cable locators, pipeline integrity systems"
+    ],
+    "industry": "Utility, Infrastructure & Construction — Locating Equipment"
+  },
+  {
+    "id": "jackwell",
+    "name": "Jackwell Engineering",
+    "country": "India",
+    "flag": "🇮🇳",
+    "category": "Pipeline Engineering",
+    "categoryKey": "oilgas",
+    "logo": "jackwell.jpg",
+    "website": "https://www.jackwellengg.com",
+    "summary": "An ISO 9001:2015 certified manufacturer of pipeline engineering and polyurethane products, established in 2019. Jackwell serves upstream and downstream oil and gas, refinery and pipeline transportation operations with pigging products, repair equipment and surge-relief valves.",
+    "products": [
+      "Pipeline leak repair clamps",
+      "Monolithic insulating joints",
+      "Pipeline pigs and pig signallers",
+      "Hot tap tees, pontoons and pressure vessels"
+    ],
+    "industry": "Pipeline Engineering / Oil & Gas Equipment Manufacturing"
+  },
+  {
+    "id": "mittal-blowers",
+    "name": "Mittal Blowers India",
+    "country": "India",
+    "flag": "🇮🇳",
+    "category": "Blowers & Air Pollution Control",
+    "categoryKey": "industrial",
+    "logo": "mittal-blowers.webp",
+    "website": "https://www.mittalblowers.com",
+    "summary": "Founded in 2005, Mittal Blowers India is a leading manufacturer of industrial air blower machines and air pollution control systems. The company delivers energy-efficient, customised air-handling solutions for cement, steel, power, pharmaceutical and petrochemical industries worldwide.",
+    "products": [
+      "Centrifugal fans and blowers (high/medium/low pressure)",
+      "Bag and pulse-jet dust filters, cartridge collectors",
+      "Wet and gas scrubbers, ESPs",
+      "Rotary air lock valves, multi-vane dampers, silencers"
+    ],
+    "industry": "Industrial Air Handling / Air Pollution Control Equipment"
+  },
+  {
+    "id": "genstar",
+    "name": "Genstar Technologies (GENTEC)",
+    "country": "United States",
+    "flag": "🇺🇸",
+    "category": "Gas Control & Regulation",
+    "categoryKey": "industrial",
+    "logo": "genstar.png",
+    "website": "https://www.genstartech.com",
+    "summary": "A global manufacturer of gas control and handling devices operating through three divisions: Industrial, Medical and Specialty Gas. GENTEC manufactures in ISO 9001, ISO 13485 and API-certified facilities and is a certified Women's Business Enterprise (WBE/WOSB).",
+    "products": [
+      "Compressed gas regulators and flowmeters",
+      "Oxy-fuel welding, heating and cutting outfits",
+      "Medical gas pipeline systems and head walls",
+      "Specialty and high-purity gas equipment"
+    ],
+    "industry": "Manufacturing — Gas Control, Medical Gas & Welding Equipment"
+  },
+  {
+    "id": "puwo",
+    "name": "Puwo SMLS (Henan Puwo Metal)",
+    "country": "China",
+    "flag": "🇨🇳",
+    "category": "Steel Pipes",
+    "categoryKey": "steel",
+    "logo": "puwo.png",
+    "website": "https://www.puwosmls.com",
+    "summary": "Established in 2015, Henan Puwo is a manufacturer and service provider of special seamless steel pipes (SMLS) with a fully automatic production line and over 1000 specifications. Products are exported to more than 50 countries across Europe, the Americas, Middle East, Southeast Asia and Africa.",
+    "products": [
+      "Seamless steel pipes and boiler tubes",
+      "Carbon and alloy steel pipes",
+      "Precision cold-drawn and rolled pipes",
+      "OCTG (oil country tubular goods) and accessories"
+    ],
+    "industry": "Steel / Metallurgy — Seamless Steel Pipe Production"
+  },
+  {
+    "id": "kingwell",
+    "name": "Kingwell Machinery",
+    "country": "China",
+    "flag": "🇨🇳",
+    "category": "Drilling & Solids Control",
+    "categoryKey": "oilgas",
+    "logo": "kingwell.svg",
+    "website": "https://www.kingwellmachinery.com",
+    "summary": "Hebei Kingwell Machinery is a supplier of high-quality oil and gas drilling equipment, solids control equipment and industrial centrifuges. Working with 100+ API-certified factories and ISO 9001:2015 certified, it serves oilfield, HDD, TBM and industrial separation sectors globally.",
+    "products": [
+      "Drilling rigs, hook blocks, swivels and rotary tables",
+      "Mud pumps (F-Series, 3NB) and spare parts",
+      "BOPs and wellhead drilling tools",
+      "Solids control: shale shakers, decanter centrifuges, mud cleaners"
+    ],
+    "industry": "Oil & Gas Equipment / Drilling & Separation Technology"
+  },
+  {
+    "id": "medenus",
+    "name": "Medenus Gas-Druckregeltechnik",
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "category": "Gas Pressure Regulation",
+    "categoryKey": "industrial",
+    "logo": "medenus.png",
+    "website": "https://www.medenus.de",
+    "summary": "Founded in 1972, Medenus is a German specialist manufacturer of gas pressure regulation technology with over 50 years of experience and worldwide sales. The company has recently expanded into hydrogen applications, with H2-ready regulators certified up to 16 bar.",
+    "products": [
+      "Gas pressure regulators (R 105, RSP 254/255 series)",
+      "Safety shut-off and relief valves",
+      "Gas filters and gas ball valves",
+      "H2-ready solutions up to 16 bar"
+    ],
+    "industry": "Industrial Gas Control / Pressure Regulation"
+  },
+  {
+    "id": "powerquip",
+    "name": "BRUCE Piling Equipment (Powerquip)",
+    "country": "South Korea",
+    "flag": "🇰🇷",
+    "category": "Piling & Foundation",
+    "categoryKey": "industrial",
+    "logo": "powerquip.svg",
+    "website": "https://www.powerquip.co.kr",
+    "summary": "BRUCE Piling Equipment, operating under Shinsegae Powerquip, is one of the worldwide leading manufacturers and suppliers of pile driving equipment. The company designs and produces high-performance hydraulic pile hammers, vibratory hammers and foundation equipment trusted on piling projects globally.",
+    "products": [
+      "Hydraulic impact pile hammers",
+      "Vibratory (vibro) hammers",
+      "Rotary heads and vibro equipment",
+      "Piling accessories"
+    ],
+    "industry": "Construction / Foundation & Piling Equipment Manufacturing"
+  },
+  {
+    "id": "pefloaters",
+    "name": "PE Floaters (Juhua Rubber & Plastic)",
+    "country": "China",
+    "flag": "🇨🇳",
+    "category": "Marine & Dredging",
+    "categoryKey": "water",
+    "logo": "pefloaters.png",
+    "website": "https://www.pefloaters.com",
+    "summary": "Shandong Binzhou Juhua is a leading Chinese manufacturer of polyethylene flotation products, specialising in pipeline floats, marine navigation buoys and floating barriers. The company serves dredging, marine and water-infrastructure industries with durable HDPE floatation solutions.",
+    "products": [
+      "Dredging pipe floats and collars",
+      "Pipeline float tie-ins and fittings",
+      "Marine navigation buoys",
+      "Floating barriers and debris booms"
+    ],
+    "industry": "Marine / Dredging & Water Infrastructure Supplies"
+  },
+  {
+    "id": "okur",
+    "name": "Okur Makina",
+    "country": "Turkey",
+    "flag": "🇹🇷",
+    "category": "Asphalt & Road Machinery",
+    "categoryKey": "industrial",
+    "logo": "okur.png",
+    "website": "https://okurmakina.com.tr",
+    "summary": "Founded in 1970 and now run by the second generation of the Okur family, Okur Makina has over 50 years of expertise in asphalt and bitumen machinery for road construction and maintenance. The company specialises in hot-oil-heated bitumen systems and innovative road-maintenance solutions.",
+    "products": [
+      "Bitumen tanks, heaters and storage systems",
+      "Asphalt sprayers and barreled bitumen melting plants",
+      "Polymer modified bitumen (PMB) plants",
+      "Bitumen emulsion and mechanical stabilization plants"
+    ],
+    "industry": "Construction / Road-Building & Asphalt Machinery"
+  },
+  {
+    "id": "hurst",
+    "name": "Hurst Boiler & Welding",
+    "country": "United States",
+    "flag": "🇺🇸",
+    "category": "Boilers & Energy Systems",
+    "categoryKey": "power",
+    "logo": "hurst.png",
+    "website": "https://www.hurstboiler.com",
+    "summary": "Hurst Boiler & Welding is a leading US manufacturer of solid fuel, biomass, wood, coal, gas and oil-fired steam and hot water boilers. The company designs and builds complete boiler systems and is known for custom-engineered solutions across industrial, commercial and institutional applications.",
+    "products": [
+      "Solid fuel, biomass and wood-fired boilers",
+      "Gas and oil-fired steam and hot water boilers",
+      "Hybrid and fuel-flexible boiler systems",
+      "Thermal fluid heaters and boiler room systems"
+    ],
+    "industry": "Manufacturing / Industrial Boilers & Energy Systems"
+  },
+  {
+    "id": "kincin",
+    "name": "Kincin (Kangqian Environment Safety)",
+    "country": "China",
+    "flag": "🇨🇳",
+    "category": "Waste & Environmental Tech",
+    "categoryKey": "water",
+    "logo": null,
+    "monogram": "KI",
+    "website": "https://www.kincin.cn",
+    "summary": "Kincin is a high-tech enterprise and the strategic domestic partner of Sweden's Envac Group for the Chinese market, having deployed systems at major hospitals including PLA General Hospital. It specialises in automated pneumatic collection systems for hospital, municipal and organic waste.",
+    "products": [
+      "Pneumatic soiled-linen and laundry collection",
+      "Pneumatic municipal waste collection systems",
+      "Hospital medical-waste collection systems",
+      "Food and kitchen waste treatment systems"
+    ],
+    "industry": "Environmental Technology — Pneumatic Waste Collection"
+  },
+  {
+    "id": "kintep",
+    "name": "Kintep Environmental Protection",
+    "country": "China",
+    "flag": "🇨🇳",
+    "category": "Water & Waste Treatment",
+    "categoryKey": "water",
+    "logo": null,
+    "monogram": "KT",
+    "website": "https://www.kintep.com",
+    "summary": "Kintep is a national high-tech enterprise focused on environmental-protection equipment and complete turnkey solutions for solid-liquid separation and intelligent sludge and waste disposal. It integrates R&D, design, manufacturing and service, serving over 10,000 customers across 50+ countries.",
+    "products": [
+      "Multi-disc (screw) sludge dewatering machines",
+      "Automatic polymer dosing devices",
+      "Belt and filter-press sludge dewatering systems",
+      "Lamella sedimentation tanks and thickeners"
+    ],
+    "industry": "Environmental Protection — Wastewater & Sludge Treatment"
+  },
+  {
+    "id": "wisco",
+    "name": "WISCO (Western India Steel Company)",
+    "country": "India",
+    "flag": "🇮🇳",
+    "category": "Steel Trading",
+    "categoryKey": "steel",
+    "logo": null,
+    "monogram": "WI",
+    "website": "https://www.wisco.in",
+    "summary": "Western India Steel Company is a Mumbai-based private limited steel-trading company incorporated around 1995. The company trades in cold-rolled coil (CRC) and hot-rolled steel sheets, serving industrial and manufacturing clients across India and for export.",
+    "products": [
+      "Cold-rolled coil (CRC) steel sheets",
+      "Hot-rolled (HR) steel sheets",
+      "Steel products trading and distribution"
+    ],
+    "industry": "Steel / Metals — Trading and Distribution"
+  }
+]
