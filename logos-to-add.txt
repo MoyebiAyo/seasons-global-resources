@@ -26,19 +26,26 @@
    Logo URL: https://www.radiodetection.com/sites/default/files/logos/RadioDetection_Logo_NEW.png
    Current monogram: RD
 
-4. KINCIN
+4. BMC CARPENTERIE  (NEW PARTNER)
+   Save as: bmcarpenterie.png
+   Source:   https://www.bmcarpenteriesrl.com
+   Note:     The site did not respond to automated requests from
+   this environment. Please visit the homepage and right-click
+   the header logo to save it. Current monogram: BC
+
+5. KINCIN
    Save as: kincin.png
    Source:   https://www.kincin.cn
    Logo URL: https://www.kincin.cn/upload/202303/1679550080.png
    (Chinese site — may require VPN or browser access.) Monogram: KI
 
-5. KINTEP
+6. KINTEP
    Save as: kintep.png
    Source:   https://www.kintep.com
    Logo URL: http://img.kintep.com/upload/202409/1726819963.png
    (Chinese site — may require VPN or browser access.) Monogram: KT
 
-6. WISCO
+7. WISCO
    Save as: wisco.png
    Source:   https://www.wisco.in
    NOTE: The wisco.in website is currently offline ("under
@@ -46,6 +53,11 @@
    Contact: info@wisco.in   Monogram: WI
 
 ====================================================================
+  REMOVED PARTNERS (logos deleted, no longer in partners.json):
+  - powerquip.svg   (BRUCE / Powerquip — civil engineering focus)
+  - okur.png        (Okur Makina — civil engineering focus)
+====================================================================
+
   AFTER DOWNLOADING:
   If you save a logo with a different extension than shown above,
   update the "logo" field in  assets/data/partners.json  to match

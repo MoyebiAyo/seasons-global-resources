@@ -95,7 +95,7 @@
   },
   {
     "id": "jackwell",
-    "name": "Jackwell Engineering",
+    "name": "Jackwell Engineering LLP",
     "country": "India",
     "flag": "🇮🇳",
     "category": "Pipeline Engineering",
@@ -202,24 +202,6 @@
     "industry": "Industrial Gas Control / Pressure Regulation"
   },
   {
-    "id": "powerquip",
-    "name": "BRUCE Piling Equipment (Powerquip)",
-    "country": "South Korea",
-    "flag": "🇰🇷",
-    "category": "Piling & Foundation",
-    "categoryKey": "industrial",
-    "logo": "powerquip.svg",
-    "website": "https://www.powerquip.co.kr",
-    "summary": "BRUCE Piling Equipment, operating under Shinsegae Powerquip, is one of the worldwide leading manufacturers and suppliers of pile driving equipment. The company designs and produces high-performance hydraulic pile hammers, vibratory hammers and foundation equipment trusted on piling projects globally.",
-    "products": [
-      "Hydraulic impact pile hammers",
-      "Vibratory (vibro) hammers",
-      "Rotary heads and vibro equipment",
-      "Piling accessories"
-    ],
-    "industry": "Construction / Foundation & Piling Equipment Manufacturing"
-  },
-  {
     "id": "pefloaters",
     "name": "PE Floaters (Juhua Rubber & Plastic)",
     "country": "China",
@@ -236,24 +218,6 @@
       "Floating barriers and debris booms"
     ],
     "industry": "Marine / Dredging & Water Infrastructure Supplies"
-  },
-  {
-    "id": "okur",
-    "name": "Okur Makina",
-    "country": "Turkey",
-    "flag": "🇹🇷",
-    "category": "Asphalt & Road Machinery",
-    "categoryKey": "industrial",
-    "logo": "okur.png",
-    "website": "https://okurmakina.com.tr",
-    "summary": "Founded in 1970 and now run by the second generation of the Okur family, Okur Makina has over 50 years of expertise in asphalt and bitumen machinery for road construction and maintenance. The company specialises in hot-oil-heated bitumen systems and innovative road-maintenance solutions.",
-    "products": [
-      "Bitumen tanks, heaters and storage systems",
-      "Asphalt sprayers and barreled bitumen melting plants",
-      "Polymer modified bitumen (PMB) plants",
-      "Bitumen emulsion and mechanical stabilization plants"
-    ],
-    "industry": "Construction / Road-Building & Asphalt Machinery"
   },
   {
     "id": "hurst",
@@ -328,5 +292,78 @@
       "Steel products trading and distribution"
     ],
     "industry": "Steel / Metals — Trading and Distribution"
+  },
+  {
+    "id": "rizzieng",
+    "name": "Rizzi Engineering",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "category": "Boiler Cleaning Systems",
+    "categoryKey": "power",
+    "logo": "rizzieng.png",
+    "website": "https://www.rizzieng.com",
+    "summary": "Rizzi Engineering is an Italian engineering and manufacturing company specialising in boiler cleaning systems, particularly soot blowers and related equipment for industrial boilers, heat exchangers and fired heaters. The company serves power generation, refining, petrochemical and oil and gas industries with cleaning equipment that maintains thermal efficiency and reduces emissions.",
+    "products": [
+      "Long retractable, rotating and multi-nozzle soot blowers",
+      "Boiler cleaning systems and customised cleaning solutions",
+      "Spare parts and retrofits for existing soot blowing equipment",
+      "Engineering of accessories for heat exchangers and process heaters"
+    ],
+    "industry": "Industrial Equipment / Energy & Power Generation Process Equipment"
+  },
+  {
+    "id": "hyspan",
+    "name": "Hyspan Precision Products",
+    "country": "United States",
+    "flag": "🇺🇸",
+    "category": "Expansion Joints & Piping",
+    "categoryKey": "industrial",
+    "logo": "hyspan.svg",
+    "website": "https://www.hyspan.com",
+    "summary": "Hyspan Precision Products is a US manufacturer of precision-engineered expansion joints, flexible piping connections and related fluid-handling components used to absorb thermal expansion, vibration and misalignment in piping systems. Its products are used in power plants, refineries, petrochemical facilities and HVAC systems where safe piping flexibility is critical.",
+    "products": [
+      "Metallic and rubber expansion joints for thermal expansion",
+      "Flexible hose assemblies and connectors",
+      "Packed slip expansion joints and pressure relief products",
+      "Seismic and vibration isolation piping components"
+    ],
+    "industry": "Industrial Manufacturing / Piping & Mechanical Components for Energy & Oil & Gas"
+  },
+  {
+    "id": "bmcarpenterie",
+    "name": "BMC Carpenterie",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "category": "Structural Steel & Fabrication",
+    "categoryKey": "industrial",
+    "logo": null,
+    "monogram": "BC",
+    "website": "https://www.bmcarpenteriesrl.com",
+    "summary": "BMC Carpenterie is an Italian metal fabrication company that designs and builds heavy welded mechanical structures, lifting equipment and industrial machinery. It serves heavy industry including oil and gas, energy, construction and infrastructure by supplying custom-welded steel fabrications, crane and hoisting components and structural assemblies.",
+    "products": [
+      "Custom structural steel and welded metal fabrications",
+      "Lifting and handling equipment (cranes, lifting frames)",
+      "Industrial machinery components and sub-assemblies",
+      "Certified welding and metalworking services"
+    ],
+    "industry": "Heavy Mechanical Fabrication / Structural Steel for Oil & Gas and Energy"
+  },
+  {
+    "id": "energoflow",
+    "name": "Energoflow",
+    "country": "Switzerland",
+    "flag": "🇨🇭",
+    "category": "Flow Metering & Instrumentation",
+    "categoryKey": "oilgas",
+    "logo": "energoflow.png",
+    "website": "https://www.energoflow.com",
+    "summary": "Energoflow AG is a Swiss manufacturer specialising in the design, engineering and production of ultrasonic flow-metering solutions for liquids and gases, with a strong focus on natural gas custody-transfer and process measurement. Its ISO 9001:2015-certified instruments are widely used in oil and gas, energy distribution and chemical industries for accurate, non-intrusive flow measurement.",
+    "products": [
+      "Ultrasonic gas flow meters (GFA and GFE series)",
+      "Ultrasonic liquid flow meters",
+      "Flow-meter accessories and transducers",
+      "Custody-transfer class measurement solutions"
+    ],
+    "industry": "Instrumentation & Measurement / Oil & Gas Flow Measurement"
   }
 ]
