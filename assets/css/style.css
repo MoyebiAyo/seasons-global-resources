@@ -236,7 +236,6 @@ p:last-child { margin-bottom: 0; }
   font-size: 1.02rem;
   color: var(--navy);
   letter-spacing: -0.01em;
-  white-space: nowrap;
 }
 .brand-name strong { color: var(--red); }
 .brand-tag {
@@ -1122,6 +1121,15 @@ textarea.form-control { resize: vertical; min-height: 130px; }
   .cta-band { background-attachment: scroll; }
   .contact-form { padding: 28px 22px; }
   .modal-header { flex-direction: column; text-align: center; }
+
+  /* Compact brand on mobile so full name fits */
+  .brand-logo { width: 38px; height: 38px; }
+  .brand-text { gap: 0; }
+  .brand-name { font-size: 0.82rem; letter-spacing: -0.02em; line-height: 1.1; }
+  .brand-tag { font-size: 0.54rem; letter-spacing: 0.12em; }
+  .header-inner { height: 68px; }
+  .site-header { }
+  .nav.mobile-open { top: 68px; height: calc(100vh - 68px); }
 }
 
 @media (max-width: 480px) {
@@ -1129,7 +1137,6 @@ textarea.form-control { resize: vertical; min-height: 130px; }
   .btn { width: 100%; }
   .hero-actions { width: 100%; }
   .partner-grid { grid-template-columns: 1fr; }
-  .brand-tag { display: none; }
   .modal-body, .modal-header { padding-left: 22px; padding-right: 22px; }
 }
 
