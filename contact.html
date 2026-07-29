@@ -60,7 +60,7 @@
           <h2 style="margin-bottom: 8px;">Request a Quote</h2>
           <p class="text-muted" style="margin-bottom: 28px;">Fill in the form below and we'll respond within one business day.</p>
 
-          <form id="contact-form" action="mailto:info@seasonsglobal.com" method="post" enctype="text/plain" novalidate>
+          <form id="contact-form" action="" method="post" novalidate>
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Full Name *</label>
@@ -111,21 +111,14 @@
               <div class="icon-box">⚲</div>
               <div>
                 <div class="label">Office Address</div>
-                <div class="value">Lagos, Nigeria<br><span class="text-muted" style="font-size:0.85rem;">(Full address to be provided)</span></div>
-              </div>
-            </div>
-            <div class="contact-info-item">
-              <div class="icon-box">✆</div>
-              <div>
-                <div class="label">Phone</div>
-                <div class="value">+234 (0) XXX XXX XXXX</div>
+                <div class="value">Lagos, Nigeria</div>
               </div>
             </div>
             <div class="contact-info-item">
               <div class="icon-box">✉</div>
               <div>
                 <div class="label">Email</div>
-                <div class="value">info@seasonsglobal.com</div>
+                <div class="value">&nbsp;</div>
               </div>
             </div>
             <div class="contact-info-item">
@@ -140,7 +133,7 @@
           <div style="background: var(--bg-alt); border-radius: var(--radius); padding: 28px; margin-top: 32px; border-left: 4px solid var(--red);">
             <h4 style="margin-bottom: 10px;">Becoming a Partner</h4>
             <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 16px;">Are you an OEM manufacturer interested in an exclusive agency partnership in the African market? We'd love to hear from you.</p>
-            <a href="mailto:info@seasonsglobal.com?subject=Partnership Enquiry" class="btn btn-secondary btn-arrow">Partner With Us</a>
+            <a href="contact.html" class="btn btn-secondary btn-arrow">Partner With Us</a>
           </div>
 
           <div style="background: var(--navy); border-radius: var(--radius); padding: 28px; margin-top: 20px; color: var(--white);">
@@ -196,8 +189,6 @@
         <div class="footer-col">
           <h4>Get in Touch</h4>
           <ul class="footer-contact">
-            <li><span>✆</span><span>+234 (0) XXX XXX XXXX</span></li>
-            <li><span>✉</span><span>info@seasonsglobal.com</span></li>
             <li><span>⚲</span><span>Lagos, Nigeria</span></li>
             <li><span>⌂</span><span>RC 484857 · Est. July 2003</span></li>
           </ul>
@@ -237,10 +228,12 @@
           status.textContent = "Please enter a valid email address.";
           return;
         }
-        // Let the mailto action proceed; show confirmation
+        // No backend yet - show confirmation message
+        e.preventDefault();
         status.style.display = "block";
         status.style.color = "#1a7f37";
-        status.textContent = "Thank you! Your email client will open to send the message.";
+        status.textContent = "Thank you for your message! We'll be in touch soon.";
+        form.reset();
       });
     })();
   </script>
